@@ -1,6 +1,8 @@
 let prompt = require('prompt-sync')();
 
-console.log("\n--------- CADASTRO DE PREÇO - NAJUDOG'S ---------\n")
+console.log("\n--------- Seja bem-vindo à {NAJUDOG'S} 🌭 ---------\n")
+
+console.log("\n--------- 💲 CADASTRO DE PREÇO 💲 ---------\n")
 
 let pão = parseFloat(prompt("Digite o preço do pão: R$"));
 let salsicha = parseFloat(prompt("Digite o preço da salsicha: R$"));
@@ -9,7 +11,7 @@ let queijo = parseFloat(prompt("Digite o preço do queijo: R$"));
 let bacon = parseFloat(prompt("Digite o preço do bacon: R$"));
 console.log("");
 
-let porcentagem_lucro = parseFloat(prompt("Digite a porcentagem de lucro desejada: "));
+let porcentagem_lucro = parseFloat(prompt("▶ Digite a porcentagem de lucro desejada: "));
 let porcentagem_visual = porcentagem_lucro;
 porcentagem_lucro = porcentagem_lucro / 100
 
@@ -26,7 +28,9 @@ console.log("Preço final do purê de batata: R$" + precoFinalPurêDeBatata.toFi
 console.log("Preço final do queijo: R$" + precoFinalQueijo.toFixed(2));
 console.log("Preço final do bacon: R$" + precoFinalBacon.toFixed(2));
 
-console.log("\n--------- OPÇÕES DE CACHORRO-QUENTE - NAJUDOG'S ---------\n")
+console.log("\n------------------------------------------------------------")
+
+console.log("\n--------- 🛒 OPÇÕES DE CACHORRO-QUENTE 🛒 ---------\n")
 
 console.log("1. CACHORRO-QUENTE COM PURÊ ")
 console.log("   * Ingredientes:")
@@ -42,7 +46,7 @@ let preco_venda1 = preco_custo1 + (preco_custo1 * porcentagem_lucro);
 console.log("   * Preço de venda: R$" + preco_venda1.toFixed(2));
 
 
-console.log("\n\n2. CACHORRO-QUENTE CREMOSO ")
+console.log("\n\n\n2. CACHORRO-QUENTE CREMOSO ")
 console.log("   * Ingredientes:")
 console.log("-> Pão")
 console.log("-> 2 salsichas")
@@ -55,7 +59,7 @@ let preco_venda2 = preco_custo2 + (preco_custo2 * porcentagem_lucro);
 console.log("   * Preço de venda: R$" + preco_venda2.toFixed(2));
 
 
-console.log("\n\n3. CACHORRO-QUENTE ESPECIAL ")
+console.log("\n\n\n3. CACHORRO-QUENTE ESPECIAL ")
 console.log("   * Ingredientes:")
 console.log("-> Pão")
 console.log("-> 1 salsicha")
@@ -85,4 +89,4 @@ console.log("   * Preço de venda do combo: R$" + preco_venda_combo.toFixed(2));
 
 console.log("\n------------------------------------------------------------\n")
 
-console.log("A porcentagem de lucro desejada foi de " + porcentagem_visual + "%.\n")
+console.log("▶ A porcentagem de lucro desejada foi de " + porcentagem_visual + "%.\n")

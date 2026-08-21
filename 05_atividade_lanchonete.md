@@ -61,4 +61,4 @@ A lanchonete possui três opções de cachorros-quentes:
   - Ingredientes;
   - Preço de custo;
   - Preço de venda.
-- Informar ao final qual porcentagem de lucro foi utilizada.
+- (✅) Informar ao final qual porcentagem de lucro foi utilizada.
