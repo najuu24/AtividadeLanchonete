@@ -4,9 +4,9 @@ console.log("\n--------- Seja bem-vindo à {NAJUDOG'S} 🌭 ---------\n")
 
 console.log("\n--------- 💲 CADASTRO DE PREÇO 💲 ---------\n")
 
-let pão = parseFloat(prompt("Digite o preço do pão: R$"));
+let pao = parseFloat(prompt("Digite o preço do pão: R$"));
 let salsicha = parseFloat(prompt("Digite o preço da salsicha: R$"));
-let purêDeBatata = parseFloat(prompt("Digite o preço do purê de batata: R$"));
+let pureDeBatata = parseFloat(prompt("Digite o preço do purê de batata: R$"));
 let queijo = parseFloat(prompt("Digite o preço do queijo: R$"));
 let bacon = parseFloat(prompt("Digite o preço do bacon: R$"));
 console.log("");
@@ -15,16 +15,16 @@ let porcentagem_lucro = parseFloat(prompt("▶ Digite a porcentagem de lucro des
 let porcentagem_visual = porcentagem_lucro;
 porcentagem_lucro = porcentagem_lucro / 100
 
-let precoFinalPao = pão + (pão * porcentagem_lucro);
+let precoFinalPao = pao + (pao * porcentagem_lucro);
 let precoFinalSalsicha = salsicha + (salsicha * porcentagem_lucro);
-let precoFinalPurêDeBatata = purêDeBatata + (purêDeBatata * porcentagem_lucro);
+let precoFinalPureDeBatata = pureDeBatata + (pureDeBatata * porcentagem_lucro);
 let precoFinalQueijo = queijo + (queijo * porcentagem_lucro);
 let precoFinalBacon = bacon + (bacon * porcentagem_lucro);
 
 console.log("\n--------- PREÇO FINAL COM LUCRO DE " + porcentagem_visual + "% ----------");
 console.log("Preço final do pão: R$" + precoFinalPao.toFixed(2));
 console.log("Preço final da salsicha: R$" + precoFinalSalsicha.toFixed(2));
-console.log("Preço final do purê de batata: R$" + precoFinalPurêDeBatata.toFixed(2));
+console.log("Preço final do purê de batata: R$" + precoFinalPureDeBatata.toFixed(2));
 console.log("Preço final do queijo: R$" + precoFinalQueijo.toFixed(2));
 console.log("Preço final do bacon: R$" + precoFinalBacon.toFixed(2));
 
@@ -39,7 +39,7 @@ console.log("-> 1 purê de batata")
 console.log("-> 1 bacon")
 console.log("-> 1 salsicha")
 
-let preco_custo1 = pão + purêDeBatata + bacon + salsicha;
+let preco_custo1 = pao + pureDeBatata + bacon + salsicha;
 console.log(" \n* Preço de custo: R$" + preco_custo1.toFixed(2));
 
 let preco_venda1 = preco_custo1 + (preco_custo1 * porcentagem_lucro);
@@ -52,7 +52,7 @@ console.log("-> Pão")
 console.log("-> 2 salsichas")
 console.log("-> 1 queijo")
 
-let preco_custo2 = pão + (salsicha * 2) + queijo;
+let preco_custo2 = pao + (salsicha * 2) + queijo;
 console.log(" \n* Preço de custo: R$" + preco_custo2.toFixed(2));
 
 let preco_venda2 = preco_custo2 + (preco_custo2 * porcentagem_lucro);
@@ -67,7 +67,7 @@ console.log("-> 1 purê de batata")
 console.log("-> 1 queijo")
 console.log("-> 1 bacon")
 
-let preco_custo3 = pão + salsicha + purêDeBatata + queijo + bacon;
+let preco_custo3 = pao + salsicha + pureDeBatata + queijo + bacon;
 console.log(" \n* Preço de custo: R$" + preco_custo3.toFixed(2));
 
 let preco_venda3 = preco_custo3 + (preco_custo3 * porcentagem_lucro);
